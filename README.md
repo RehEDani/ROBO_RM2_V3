@@ -1,5 +1,5 @@
 # ROBO_RM2_V3
-VERSÃO DO CODIGO COM TRES TIPOS DE TRATAMENTOS: PROCESSO 1: PREPARAR BASE TELEFONICA,PROCESSO 2:ATUALIZAR CARGA, PROCESSO 3:Tratador Universal de Base.
+
 import pandas as pd
 import customtkinter as ctk
 from tkinter import filedialog, messagebox
